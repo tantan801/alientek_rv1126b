@@ -1,0 +1,1 @@
+/home/alientek/atk_dlrv1126b_linux6.1_sdk/buildroot/package/live555/0001-Add-a-pkg-config-file-for-the-shared-libraries.patch
